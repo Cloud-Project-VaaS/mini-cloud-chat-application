@@ -8,9 +8,6 @@ A simple real-time chat application built with Node.js, Express, and Socket.IO t
 - ✅ Private messaging between users
 - ✅ User registration and online user list
 - ✅ Chat history preservation when switching between users
-- ✅ Clean and responsive UI
-- ✅ Auto-scroll to latest messages
-- ✅ Enter key support for sending messages
 
 ## Tech Stack
 
@@ -79,14 +76,4 @@ chatbot/
   - `userList` - Broadcast updated user list
   - `disconnect` - Handle user disconnection
 
-## Contributing
 
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add some amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
